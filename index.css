@@ -1,0 +1,53 @@
+@font-face {
+  font-family: 'Cursed Timer ULiL';
+  src: url('fonts/CursedTimerUlil-Aznm.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+body {
+    margin: 0;
+    background-color: #0C4A6E;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+h3{
+    text-align: center;
+    color: #ffffff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+#home-score, #guest-score{
+    text-align: center;
+    padding: 10px 10px;
+    font-size: 97px;
+    background-color: #080001;
+    width: 120px;
+    height: 100px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    color: #E11D48;
+}
+
+button{
+    display: block;
+    margin: 0 auto;
+    color: #9AABD8;
+    background-color: #0C4A6E;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    margin-top: 20px;
+    border-color: #9AABD8;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#home-btns, #guest-btns{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
